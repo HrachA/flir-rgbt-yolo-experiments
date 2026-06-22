@@ -1,0 +1,22 @@
+defaults:
+  model: yolov8n.pt
+  imgsz: 640
+  epochs: 100
+  batch: 16
+  device: 0
+  project: runs/train
+  seeds: [0]
+experiments:
+  - name: flir_rgb_yolov8n
+    data: prepared/flir_rgb/data.yaml
+    modality: rgb
+  - name: flir_thermal_yolov8n
+    data: prepared/flir_thermal/data.yaml
+    modality: thermal
+  - name: flir_early_rgb_gray_thermal_yolov8n
+    data: prepared/flir_early_fusion_rgb_gray_thermal/data.yaml
+    modality: rgb_thermal
+    fusion: early
+# Add models supported by your installed Ultralytics release, for example:
+#  - {name: flir_rgb_yolo11n, data: prepared/flir_rgb/data.yaml, model: yolo11n.pt}
+

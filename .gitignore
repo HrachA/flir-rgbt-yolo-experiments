@@ -1,0 +1,35 @@
+# Data, generated datasets, runs, and weights
+data/*
+!data/README.md
+prepared/
+runs/
+outputs/*
+!outputs/.gitkeep
+datasets/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.torchscript
+
+# Python / notebooks / IDE
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# OS and large archives
+.DS_Store
+Thumbs.db
+*.zip
+*.tar
+*.tar.gz
+*.7z
+

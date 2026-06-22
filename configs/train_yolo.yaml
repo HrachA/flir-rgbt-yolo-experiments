@@ -1,0 +1,11 @@
+model: yolov8n.pt
+imgsz: 640
+epochs: 100
+batch: 16
+device: 0
+workers: 8
+seed: 0
+project: runs/train
+patience: 50
+deterministic: true
+

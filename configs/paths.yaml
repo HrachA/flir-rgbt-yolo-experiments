@@ -1,0 +1,21 @@
+# Override these values for dataset layouts that automatic discovery cannot infer.
+dataset_root: null
+rgb_dirs:
+  - images_rgb_train
+  - images_rgb_val
+
+thermal_dirs: []
+
+annotation_files:
+  - images_rgb_train/coco.json
+  - images_rgb_val/coco.json
+
+split_aliases:
+  train: [train, training]
+  val: [val, valid, validation]
+  test: [test, testing]
+pairing:
+  # Removed from lowercase stems before RGB/thermal matching.
+  remove_tokens: [rgb, thermal, ir, visible, aligned]
+  metadata_file: null
+
